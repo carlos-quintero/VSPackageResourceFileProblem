@@ -1,0 +1,2 @@
+# VSPackageResourceFileProblem
+VSPackageResourceFileProblem
